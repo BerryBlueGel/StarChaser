@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "sword_pilot",
+  "version": "1.2.3",
+  "name": "Star Chaser",
+  "icon": "assets/swordpilot/textures/gui/star_chaser.png",
+  "description": "Client-side combat automation for sword duels and elytra mace dives. Choose a target or sweep visible entities. Chinese interface.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "swordpilot.SwordPilot"
+    ]
+  },
+  "mixins": [
+    "swordpilot.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.19.5"
+  },
+  "authors": [
+    "BerryBlueGel"
+  ],
+  "contact": {
+    "sources": "https://github.com/BerryBlueGel/StarChaser"
+  }
+}

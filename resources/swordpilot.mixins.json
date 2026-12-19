@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "swordpilot.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["KeyboardMixin", "MouseMixin", "MinecraftMixin", "KeyMappingMixin", "HudMixin", "SkyMixin",
+    "TweakerooFreeCameraRulesMixin", "TweakerooCameraMovementMixin"],
+  "injectors": {"defaultRequire": 1}
+}
