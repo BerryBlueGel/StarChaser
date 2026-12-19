@@ -2,27 +2,11 @@
   "schemaVersion": 1,
   "id": "sword_pilot",
   "version": "1.2.3",
-  "name": "Star Chaser",
+  "name": "知更 · 逐星",
   "icon": "assets/swordpilot/textures/gui/star_chaser.png",
-  "description": "Client-side combat automation for sword duels and elytra mace dives. Choose a target or sweep visible entities. Chinese interface.",
+  "description": "展开星潮领域，锁定目标，选择剑斗或烟花鞘翅锤。纯客户端战斗模组，默认按 C + Z 展开。",
   "environment": "client",
-  "entrypoints": {
-    "client": [
-      "swordpilot.SwordPilot"
-    ]
-  },
-  "mixins": [
-    "swordpilot.mixins.json"
-  ],
-  "depends": {
-    "minecraft": "26.3",
-    "java": ">=25",
-    "fabricloader": ">=0.19.5"
-  },
-  "authors": [
-    "BerryBlueGel"
-  ],
-  "contact": {
-    "sources": "https://github.com/BerryBlueGel/StarChaser"
-  }
+  "entrypoints": {"client": ["swordpilot.SwordPilot"]},
+  "mixins": ["swordpilot.mixins.json"],
+  "depends": {"minecraft": "26.3", "java": ">=25", "fabricloader": ">=0.19.5"}
 }

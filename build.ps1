@@ -1,6 +1,6 @@
 param(
-    [string]$MinecraftHome = "$env:APPDATA\.minecraft",
-    [string]$Instance = '26.3'
+    [string]$MinecraftHome = 'D:\.minecraft',
+    [string]$Instance = '26.3邦溪'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -11,7 +11,7 @@ $Workspace = $PSScriptRoot
 $BuildPath = Join-Path $Workspace 'build'
 $Classes = Join-Path $BuildPath 'classes'
 $ModVersion = (Get-Content -Raw -LiteralPath (Join-Path $Workspace 'resources/fabric.mod.json') | ConvertFrom-Json).version
-$Output = Join-Path $BuildPath "StarChaser-fabric-26.3-$ModVersion.jar"
+$Output = Join-Path $BuildPath "sword-pilot-$ModVersion+26.3.jar"
 
 $Libraries = foreach ($Library in $Metadata.libraries) {
     if ($Library.rules) {
@@ -45,4 +45,3 @@ if ($LASTEXITCODE) { throw 'Java compilation failed.' }
 & (Join-Path $JavaBin 'jar.exe') --create --file $Output -C $Classes . -C (Join-Path $Workspace 'resources') .
 if ($LASTEXITCODE) { throw 'JAR packaging failed.' }
 [pscustomobject]@{ Path = $Output; MinecraftHome = $MinecraftHome; ClassPath = $ClassPath; CompileClassPath = $CompileClassPath; JavaBin = $JavaBin; Metadata = $Metadata }
-

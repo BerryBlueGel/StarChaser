@@ -11,7 +11,7 @@ Choose a target and watch the dive. Star Chaser automates aiming, movement, equi
 
 ## First flight
 
-1. Install Fabric Loader 0.19.5 or later for Minecraft 26.3 with Java 25. Put [StarChaser-fabric-26.3-1.2.3.jar](https://github.com/BerryBlueGel/StarChaser/releases/tag/v1.2.3) in the instance's mods folder. Remove any previous Sword Pilot jar first. Both use the same mod ID and key settings.
+1. Install Fabric Loader 0.19.5 or later for Minecraft 26.3 with Java 25. Put [sword-pilot-1.2.3+26.3.jar](https://github.com/BerryBlueGel/StarChaser/releases/tag/v1.2.3) in the instance's mods folder. Remove any previous Sword Pilot jar first. The original in-game name is 知更 · 逐星.
 2. Put a sword on the hotbar for **剑斗**. For **鞘翅锤**, bring a mace, at least two rockets, and usable elytra on the hotbar or equipped. Leave space to stow the wings or bring a chestplate on the hotbar.
 3. Press **C + Z** to open Star Tide. Hold **Z** near a visible target and left-click to lock. Scroll to choose a style and left-click again to start.
 4. Right-click to cancel or stop fighting. **Esc** exits the domain. Press **C + Z** again inside the domain to rebind keys or open the classic menu.
@@ -41,4 +41,5 @@ Use PowerShell 7 and JDK 25 with java, javac and jar on PATH. The script reads a
 ~~~
 
 Set the instance argument to the actual version folder name. The compiled jar is written to build/. Minecraft and dependency binaries are not included.
+
 
